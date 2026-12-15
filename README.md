@@ -23,4 +23,4 @@ BSc Computer Science, Taibah University (2026) · Saudi Digital Academy Data Sci
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rasha-almutairi-6b506524a)
+[Website](https://rasha-hmoud.github.io) · [LinkedIn](https://www.linkedin.com/in/rasha-almutairi-6b506524a)
