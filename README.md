@@ -1,6 +1,6 @@
 # Hi, I'm Rasha AlMutairi
 
-AI engineer in Riyadh. I build LLM applications that people can trust: retrieval-augmented generation, AI agents and document intelligence, with checks that catch the model when it is wrong, served through Python APIs.
+AI engineer in Medina. I build LLM applications that people can trust: retrieval-augmented generation, AI agents and document intelligence, with checks that catch the model when it is wrong, served through Python APIs.
 
 BSc Computer Science, Taibah University (2026) · Saudi Digital Academy Data Science Bootcamp (2026)
 
